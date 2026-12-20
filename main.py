@@ -275,8 +275,8 @@ polygon([(536, 414), (477, 424), (527, 439)], STRIPE)
 polygon([(538, 449), (478, 455), (525, 469)], STRIPE)
 
 # Worried brows: high inside edges make the expression uneasy.
-curve([(209, 370), (230, 350), (259, 350), (280, 365)], INK, 10)
-curve([(364, 364), (386, 347), (416, 352), (437, 372)], INK, 10)
+curve([(207, 374), (228, 348), (258, 340), (283, 352)], INK, 11)
+curve([(361, 350), (385, 338), (415, 346), (439, 376)], INK, 11)
 
 # Huge eyes looking sharply left, away from the mug.
 ellipse(265, 414, 69, 62, INK)
